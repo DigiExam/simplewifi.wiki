@@ -1,7 +1,7 @@
 This is my simple implentation which works with windows 10 1703, 64 Bit Professional with WIFI WPA2-PSK
 `network.Dot11PhyTypes`
 should be enhanced by someone with more wifi knowhow, for me it works
-`    
+`    private bool;
     var network = new WlanAvailableNetwork();
     network.dot11BssType = Dot11BssType.Infrastructure;
     network.Dot11PhyTypes = new[] { Dot11PhyType.Any };
