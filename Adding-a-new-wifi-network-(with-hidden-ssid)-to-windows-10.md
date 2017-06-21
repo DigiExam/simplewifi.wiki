@@ -26,4 +26,4 @@ should be enhanced by someone with more wifi knowhow, for me it works
     network.profileName = item.SSID;
     var authrequest = new AuthRequest(ap) { Password = item.Key };
     bool connected = ap.Connect(authrequest, true);
-    return connected;`
+    return connected;
