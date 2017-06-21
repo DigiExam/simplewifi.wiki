@@ -1,5 +1,4 @@
-`
-var network = new WlanAvailableNetwork();
+`var network = new WlanAvailableNetwork();
 network.dot11BssType = Dot11BssType.Infrastructure;
 network.Dot11PhyTypes = new[] { Dot11PhyType.Any };
 
